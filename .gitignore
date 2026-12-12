@@ -3,3 +3,8 @@
 !.env.example
 *.zip
 node_modules/
+.DS_Store
+Thumbs.db
+
+# Copia local del repositorio anidada por error
+/verde-marga-marga-mobile/

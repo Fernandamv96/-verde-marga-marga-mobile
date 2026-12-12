@@ -17,7 +17,21 @@ Muestra a usuarios y evaluadores cómo se usaría la app en el teléfono (recicl
 
 ## Stack
 
-HTML + Tailwind CSS (CDN) + JavaScript plano en un solo archivo. Sin build.
+HTML + Tailwind CSS (CDN) + JavaScript plano. Sin build.
+
+```
+index.html              Marco del teléfono y navegación
+css/styles.css          Estilos propios
+js/data.js              Datos de ejemplo
+js/icons.js             Iconos SVG
+js/pages.js             HTML de cada pantalla
+js/app.js               Navegación, modales y eventos
+js/tailwind-config.js   Colores de la marca
+```
+
+## Qué está simulado
+
+El escaneo QR, la validación en blockchain, los sensores de los contenedores y las recomendaciones de IA son de demostración. No hay backend: al recargar la página todo vuelve al estado inicial.
 
 ## Cómo correrlo localmente
 
@@ -34,7 +48,7 @@ npm run lint            # html-validate
 ## 💡 Qué aprendí
 
 - A diseñar primero para móvil (navegación inferior, tarjetas y jerarquía de métricas).
-- A limpiar el código generado por IA: se quitó un widget publicitario inyectado que abría enlaces externos sin `noopener`.
+- A limpiar el código generado por IA: se quitó un widget publicitario inyectado que abría enlaces externos sin `noopener`, y un script que enviaba datos de la página a la ventana que la incrustara.
 
 ## 📄 Licencia
 
